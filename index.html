@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Leo Kukhar · Senior Software Engineer</title>
-<meta name="description" content="Leo Kukhar — senior software engineer with a decade of experience building backend systems, cloud-native architectures, and developer tooling." />
+<title>Leo Kukhar · Engineering Manager</title>
+<meta name="description" content="Leo Kukhar — engineering manager with a decade of experience building backend systems, cloud-native architectures, and developer tooling." />
 <meta name="theme-color" content="#0e0e0d" media="(prefers-color-scheme: dark)" />
 <meta name="theme-color" content="#f8f6f1" media="(prefers-color-scheme: light)" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c9a96e'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%230e0e0d' text-anchor='middle' font-style='italic'%3Elk%3C/text%3E%3C/svg%3E" />
@@ -553,6 +553,22 @@
 
   .footer-links a:hover { color: var(--accent); }
 
+  /* ROLE HISTORY (multiple titles at one company) */
+  .exp-roles {
+    list-style: none;
+    margin: 0 0 1.25rem;
+    padding: 0;
+  }
+
+  .exp-roles li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 2px 1rem;
+    padding: 0.4rem 0;
+  }
+
   /* CURRENT-LINE (CertifID placeholder) */
   .current-line {
     font-family: 'DM Mono', monospace;
@@ -690,7 +706,7 @@
 <section id="hero">
   <div class="container">
     <div class="hero-content">
-      <p class="hero-eyebrow reveal reveal-1">// senior software engineer</p>
+      <p class="hero-eyebrow reveal reveal-1">// engineering manager</p>
       <h1 class="reveal reveal-2">Leo<br><em>Kukhar</em></h1>
       <p class="hero-bio reveal reveal-3">
         A decade of building backend systems, cloud-native architectures, and developer tooling.
@@ -761,15 +777,20 @@
         <button class="exp-header" type="button" onclick="toggleExp('exp-certifid')" aria-expanded="true" aria-controls="exp-certifid-body">
           <div>
             <div class="exp-company">CertifID</div>
-            <div class="exp-role">Senior Software Engineer</div>
+            <div class="exp-role">Engineering Manager</div>
           </div>
           <div class="exp-meta">
-            <div class="exp-date">Jan 2024 — Present</div>
+            <div class="exp-date">Aug 2022 — Present</div>
             <svg class="exp-chevron" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </div>
         </button>
         <div class="exp-body" id="exp-certifid-body">
           <div class="exp-divider"></div>
+          <ul class="exp-roles">
+            <li><span class="exp-role">Engineering Manager</span><span class="exp-date">Dec 2026 — Present</span></li>
+            <li><span class="exp-role">Senior Software Engineer II</span><span class="exp-date">Jan 2024 — Dec 2026</span></li>
+            <li><span class="exp-role">Senior Software Engineer</span><span class="exp-date">Aug 2022 — Jan 2024</span></li>
+          </ul>
           <div class="current-line">
             <span class="prompt-mark">$</span>
             <span>Currently building amazing things</span><span class="cursor">_</span>
